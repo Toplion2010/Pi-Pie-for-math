@@ -225,3 +225,7 @@ If you need help with setup or customization — reach out!
 ---
 
 **Good luck at Math Week! 🎓📐**
+
+---
+
+Maintained by [Seymur Aghayev](https://seymur.top).
